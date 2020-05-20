@@ -1,6 +1,6 @@
 This article aims to provide a precise semantic model for Forth programs, and demonstrate how this semantic model allows us to infer and check types in a uniform manner.
 
-A stack can be viewed as a heterogeneous tuple with the unit element `()` representing the bottom of the stack. So a stack `1 True 3` has the semantic mapping to `(1,(True,(3,())))`, with type `(Int, (Bool, (Int, ())))`. We will abbreviate `a:b:c:s` for `(a,(b,(c,s)))`. Lowercase letters will be used for type variables.
+A stack can be viewed as a heterogeneous tuple with the unit element `()` representing the bottom of the stack. So a stack `1 True 3` has the semantic mapping to `(1, (True, (3, ())))`, with type `(Int, (Bool, (Int, ())))`. We will abbreviate `a:b:c:s` for `(a,(b,(c,s)))`. Lowercase letters will be used for type variables.
 
 A Forth program fragment is a series of words `f g h ...`, with concatenation of fragments corresponding to flipped function application `;`, which has type `(a -> b) -> (b -> c) -> (a -> c)`. These words `f`, `g`, `h` all a stack and return a stack. Consider the example
 
