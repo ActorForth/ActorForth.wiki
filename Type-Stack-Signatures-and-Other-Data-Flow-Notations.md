@@ -9,6 +9,6 @@ by Jeff Fox on Forth Day 2008 SVFIG
 
 Video: [Forth Day 2008 - Jeff Fox (SVFiG)](https://www.youtube.com/watch?v=V8U1Kghy0QI)
 
-PDF: [Stuff](/docs/refdocs/CSP-Data-Flow_Diagrams.pdf)
+PDF: [Stuff](docs/refdocs/CSP-Data-Flow_Diagrams.pdf)
 
 
