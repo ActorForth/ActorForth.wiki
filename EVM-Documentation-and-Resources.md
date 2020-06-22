@@ -23,3 +23,7 @@ stop
 ***
 [Notes on the EVM](https://github.com/CoinCulture/evm-tools/blob/master/analysis/guide.md)
 A readable guide on the details of the EVM and bytecode.
+
+***
+[EVM Illustrated](https://takenobu-hs.github.io/downloads/ethereum_evm_illustrated.pdf)
+
