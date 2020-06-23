@@ -6,19 +6,31 @@ Official Yellow Paper of the Ethereum project.
 
 Gives an example of a contract that acts a key/value store. In the [evm-assembler](https://github.com/siraben/evm-assembler) this contract is  written as follows.
 ```lisp
-0 calldataload
+30
+dup
+contract-start
+1 + ;; HACK: adjust the address
+0
+codecopy
+0
+return
+stop
+;; Contract starts
+(label contract-start)
+(org 0)
+0
+calldataload
 sload
-;; If the key is not in storage, jump to write it.
-not (jumpi write_storage)
-;; Already in storage, stop.
+iszero
+(jumpi foo)
 stop
-(label write_storage)
-;; Get the value, key.
-32 calldataload
-0 calldataload
-;; Store it.
+(label foo)
+32
+calldataload
+0
+calldataload
 sstore
-stop
+
 ```
 ***
 [Notes on the EVM](https://github.com/CoinCulture/evm-tools/blob/master/analysis/guide.md)
