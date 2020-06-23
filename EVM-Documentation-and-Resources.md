@@ -40,3 +40,6 @@ A readable guide on the details of the EVM and bytecode.
 ***
 [EVM Illustrated](https://takenobu-hs.github.io/downloads/ethereum_evm_illustrated.pdf)
 
+
+***
+[Ethreum LOGS explained](https://medium.com/mycrypto/understanding-event-logs-on-the-ethereum-blockchain-f4ae7ba50378#:~:text=Logging%20in%20Ethereum&text=A%20log%20record%20can%20be,or%20a%20change%20of%20ownership.&text=Each%20log%20record%20consists%20of,going%20on%20in%20an%20event.)
