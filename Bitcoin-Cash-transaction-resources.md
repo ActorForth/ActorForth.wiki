@@ -1,4 +1,4 @@
-## Bitcoin transactions form scratch
+## Bitcoin transactions from scratch
 https://medium.com/deqode/bitcoin-transactions-made-easy-c3aa838545d4
 
 ## How to create a raw bitcoin transaction — step by step
